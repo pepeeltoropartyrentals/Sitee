@@ -1,0 +1,115 @@
+/* FAQ Page Styles - Matching Pepe El Toro Theme */
+
+/* Body & container */
+body {
+  font-family: Arial, sans-serif;
+  color: #5a1200;
+  background: #fff6ea;
+  margin: 0;
+}
+
+/* FAQ Hero Section */
+.faq-hero {
+  background: #eac37d;
+  padding: 80px 20px;
+  text-align: center;
+  color: #5a1200;
+}
+
+.faq-hero h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.faq-hero p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* FAQ Section */
+.faq-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.faq-inner h2 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #5a1200;
+}
+
+/* Individual FAQ Items */
+.faq-item {
+  background: #fff6ea;
+  border: 2px solid #eac37d;
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.faq-item:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.faq-item h3 {
+  font-size: 22px;
+  margin: 0;
+  cursor: pointer;
+  position: relative;
+  color: #5a1200;
+}
+
+.faq-item h3::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff6b2d;
+  transition: transform 0.3s;
+}
+
+.faq-item p {
+  font-size: 18px;
+  line-height: 28px;
+  margin-top: 15px;
+  color: #5a1200;
+}
+
+/* Accordion functionality - initially hide answers */
+.faq-item p {
+  display: none;
+}
+
+/* Footer */
+.site-footer {
+  background: #5a1200;
+  color: #fff6ea;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.footer-links a {
+  color: #fff6ea;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .faq-hero h1 { font-size: 36px; }
+  .faq-hero p { font-size: 16px; }
+  .faq-item h3 { font-size: 20px; }
+  .faq-item p { font-size: 16px; }
+}
